@@ -60,3 +60,7 @@ Functional requirements:
 ### Camera:
 Functional requirements:
 * The camera should provide feed from the emulator to application. 
+
+### Gyroscope:
+Functional requirements: 
+* The car should be able to rotate in any given direction without moving forward or backwards. 
