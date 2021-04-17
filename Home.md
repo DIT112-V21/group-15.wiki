@@ -56,3 +56,7 @@ Nonfunctional requirements:
 ### API in the Application:
 Functional requirements:
 * The application should have a fully working API integrated to send and receive commands to the car.
+
+### Camera:
+Functional requirements:
+* The camera should provide feed from the emulator to application. 
