@@ -55,8 +55,9 @@ Functional requirements:
 
 ### Switch: 
 Functional requirements:
-* The camera should provide feed from the emulator to application. 
+* The application and the car should have a with feature that user can change between automatic and manual driving. 
 
 ### Registration of User:
 Functional requirements:
-* The application should have a registration feature.
+* The application should have a registration feature that registers users using firebase. 
+
