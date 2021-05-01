@@ -45,14 +45,6 @@ Non-functional requirements:
 * The car should be able to avoid obstacles from a reasonable distance.
 
 
-### Connect car to Bluetooth:
-Functional requirements:
-* The car should be able to establish a Bluetooth connection.
-
-Nonfunctional requirements:
-* The car should be able to connect with the application in 5 seconds.
-
-
 ### API in the Application:
 Functional requirements:
 * The application should have a fully working API integrated to send and receive commands to the car.
@@ -61,6 +53,7 @@ Functional requirements:
 Functional requirements:
 * The camera should provide feed from the emulator to application. 
 
-### Gyroscope:
-Functional requirements: 
-* The car should be able to rotate in any given direction without moving forward or backwards. 
+### Switch:
+Functional requirements:
+* The application should have an option to switch between manual control and autonomous driving (self driving).
+
