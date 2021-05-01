@@ -53,7 +53,10 @@ Functional requirements:
 Functional requirements:
 * The camera should provide feed from the emulator to application. 
 
-### Switch:
+### Switch: 
 Functional requirements:
-* The application should have an option to switch between manual control and autonomous driving (self driving).
+* The camera should provide feed from the emulator to application. 
 
+### Registration of User:
+Functional requirements:
+* The application should have a registration feature.
