@@ -13,26 +13,16 @@ Non-Functional requirements:
 * The car should be able to move at the chosen speed each time.
 
 
-### Autonomous Carrier:
-Functional requirements:
-* The carrier should be able to connect with the smart car.
-* The carrier should be able to follow the car.
-
-
 ### Application:
 Functional requirements:  
 * The system should allow authorized users.
 * The system should allow the user to use the car remotely.
-
+* The system should ask for the username and password in order to connect with the car.
+* The application should have a registration feature that registers users using firebase. 
 
 ### Connect car to the Application:
 Functional requirements: 
 * The car should be able to connect with applications via Bluetooth so the user is able to control it either manually or automatically.
-
-
-### Authorized Users:
-Functional requirements: 
-* The system should ask for the username and password in order to connect with the car.
 
 
 ### Avoiding obstacles: 
@@ -55,9 +45,6 @@ Functional requirements:
 
 ### Switch: 
 Functional requirements:
-* The application and the car should have a with feature that user can change between automatic and manual driving. 
+* The application and the car should have a feature that a user can change between automatic and manual driving. 
 
-### Registration of User:
-Functional requirements:
-* The application should have a registration feature that registers users using firebase. 
 
