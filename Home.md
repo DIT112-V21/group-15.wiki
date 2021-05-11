@@ -17,14 +17,17 @@ Non-Functional requirements:
 Functional requirements:  
 * The system should allow authorized users.
 * The system should allow the user to use the car remotely.
-* The application and the car should have a feature that a user can change between automatic and manual driving. 
+* The application and the car should have a feature that a user can change between autopilot and manual driving. 
 * The camera should provide feed from the emulator to application. 
 * The application should have a fully working API integrated to send and receive commands to the car.
-
-
-### Connect car to the Application:
-Functional requirements: 
 * The car should be able to connect with applications via MQTT so the user is able to control it either manually or automatically.
+
+Non-Functional requirements:
+
+* The application should be easy to use.
+* The application should be safe for all users.
+* The application should be in English. 
+
 
 
 ### Avoiding obstacles: 
@@ -38,8 +41,13 @@ Non-functional requirements:
 
 
 ### Accounts: 
+Functional requirements: 
 * The system should ask for the username and password in order to be able to use the application.
 * The application should have a registration feature that registers users using firebase. 
+
+Non-functional requirements:
+* The application should be easy to use. 
+* The application should be safe to use for all type of users. 
 
 
 
