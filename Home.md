@@ -22,7 +22,7 @@ Functional requirements:
 
 ### Connect car to the Application:
 Functional requirements: 
-* The car should be able to connect with applications via Bluetooth so the user is able to control it either manually or automatically.
+* The car should be able to connect with applications via MQTT so the user is able to control it either manually or automatically.
 
 
 ### Avoiding obstacles: 
