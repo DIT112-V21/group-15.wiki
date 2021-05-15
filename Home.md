@@ -6,7 +6,7 @@
 Functional requirements: 
 * The car should be able to make it back and forth.
 * The car should be able to move left and right.
-* The car should be able to connect to the autonomous carrier.
+* The car should be able to controlled with voice commands. 
 
 Non-Functional requirements:
 * The car should respond in less than 2 seconds.
@@ -17,10 +17,11 @@ Non-Functional requirements:
 Functional requirements:  
 * The system should allow authorized users.
 * The system should allow the user to use the car remotely.
-* The application and the car should have a feature that a user can change between autopilot and manual driving. 
+* The application and the car should have a feature that a user can change between voice commands and manual driving. 
 * The camera should provide feed from the emulator to application. 
 * The application should have a fully working API integrated to send and receive commands to the car.
-* The car should be able to connect with applications via MQTT so the user is able to control it either manually or automatically.
+* The car should be able to connect with applications via MQTT so the user is able to control it either manually or with voice commands.
+* The application should contain a voice command library where the user knows what commands they can use. 
 
 Non-Functional requirements:
 
