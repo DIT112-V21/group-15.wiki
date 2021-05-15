@@ -2,8 +2,7 @@
 | ------------- | ------------- | ------------- | ------------- |
 |Improvement of UI| - | [Improvement](https://github.com/DIT112-V21/group-15/issues/35)| Improvements in the features that are already implemented. | 
 |Registration of user | The application should have a registration feature| [Registration ](https://github.com/DIT112-V21/group-15/issues/34) | - |
-
-|Voice control| The application should have a voice command controller that users can use to navigate with the car.| (https://github.com/DIT112-V21/group-15/issues/36) | - |
+|Voice control| The application should have a voice command controller that users can use to navigate with the car.| [Voice control](https://github.com/DIT112-V21/group-15/issues/36)  | - |
 
 **Sprint #3 Evaluation**
 
@@ -11,4 +10,4 @@
 | ------------- | ------------- | ------------- | ------------- |
 |Improvement of UI| - | [Improvement](https://github.com/DIT112-V21/group-15/issues/35)| Needs more work, a lot of improvements have already happened but needs more work | 
 |Registration of user | The application should have a registration feature| [Registration ](https://github.com/DIT112-V21/group-15/issues/34) | Needs more work, haven't been able to fix because firebase is giving us errors.|
-| Voice control  | The application should have a voice command controller that users can use to navigate with the car.| [Voice control](https://github.com/DIT112-V21/group-15/issues/36) | We actually had to change our idea of what we wanted to do, so the switch has changed from automatic to manual driving to actually changing between manual to voice control. This is currently under work and needs more time.  |
+| Voice control  | The application should have a voice command controller that users can use to navigate with the car.| [Voice control](https://github.com/DIT112-V21/group-15/issues/36) | The implementation is done, what needs to be done is to clean up the code and fix small issues around the code. |
