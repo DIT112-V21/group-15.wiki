@@ -13,7 +13,7 @@
 * The user will be asked to provide user credentials in order to use the application as a manner of security. Every person will have their own personal profile which will be the main requirement for the user to use the software.
 
 ### Voice command:
-* The user will be able to control and drive the smart with just their voice. 
+* The user will be able to control and drive the smart car with just their voice. 
 
 ### Joystick Control: 
 * The user will be able to control the direction of the car through a joystick, having the option to manage 4 basic directions for the car. 
