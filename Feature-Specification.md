@@ -15,9 +15,6 @@
 ### Voice command:
 * The user are able to control and drive the smart car with just their voice. 
 
-### Joystick Control: 
-* The user are able to control the direction of the car through a joystick, having the option to manage 4 basic directions for the car. 
-
 ### Camera feed:
 * The user has a first person view of the passage, which they can see through the video feed implemented in the application. 
 
