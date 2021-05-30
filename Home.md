@@ -16,7 +16,7 @@ Non-Functional requirements:
 Functional requirements:  
 * The system should allow authorized users.
 * The system should allow the user to use the car remotely.
-* The application should provide users with options of how they want to control the car (Voice command, Joystick, Controller)  
+* The application should provide users with options of how they want to control the car (Voice command, Controller)  
 * The camera should provide feed from the emulator to application. 
 * The application should have a fully working API integrated to send and receive commands to the car.
 * The car should be able to connect with applications via MQTT so the user is able to control the car.
