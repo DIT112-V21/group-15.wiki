@@ -1,4 +1,4 @@
-**Sprint #2 Planning **
+
 
 | Milestones/tasks to be covered in Sprint #2  |Requirements to be covered with the according milestone / task| Issues | Notes | 
 | ------------- | ------------- | ------------- | ------------- |
